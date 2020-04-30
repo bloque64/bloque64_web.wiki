@@ -36,9 +36,9 @@ Evita los sinónimos innecesarios Y las metáforas incomprensibles, los adjetivo
 No te excedas con el vocabulario especializado Piensa en que un lector medio puede no entenderlo; pero tampoco menosprecies al lector; busca el término medio.
 
 Cuidado con siglas o acrónimos Si usas siglas o acrónimos es mejor que añadas, en un paréntesis, su significado (al menos la primera vez).
--
+
 Desarrolla el tema de forma ordenada Organiza la información; usa conectores textuales (en primer lugar, en segundo / por un lado, por otro) que ayudan a exponer y contrastar los diferente puntos de vista; además añaden belleza formal y dan la impresión de claridad argumental.
 
 Infórmate bien sobre lo que estás hablando. Si te surgen dudas, dedica algo de tiempo a investigar. Piensa en que esas dudas pueden surgirle también a tu lector y no puede quedarse sin respuestas.
--
+
 (fuente: https://www.victoriamonera.com/escribir-un-articulo-de-opinion-paso-a-paso/)
