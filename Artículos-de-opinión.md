@@ -2,9 +2,9 @@ Guía del autor de artículos de opinión.
 
 Elige y define bien el tema del que vas a hablar. Necesitas estar bien informado sobre ese tema. Si ya lo conoces, perfecto; si no, busca información y organízala. Para que el artículo resulte interesante tienes que aportar alguna novedad; generalmente, el artículo trata de un tema actual por lo que el lector ya tiene una información previa; ofrécele algo nuevo que lo atraiga.
 
-**Cuál es el fin de tu artículo. ** ¿qué quieres conseguir con tu artículo? Un artículo de opinión puede tener diferentes objetivos: opinar sobre algo, animar a lector a que actúe, mostrar un nuevo punto de vista, aportar una teoría nueva… Generalmente, el lector de artículos de opinión no lee solo para entretenerse (a diferencia de un lector de novelas o relatos), sino para aprender algo nuevo o ver un tema de actualidad desde otra perspectiva.
+** Cuál es el fin de tu artículo. ** ¿qué quieres conseguir con tu artículo? Un artículo de opinión puede tener diferentes objetivos: opinar sobre algo, animar a lector a que actúe, mostrar un nuevo punto de vista, aportar una teoría nueva… Generalmente, el lector de artículos de opinión no lee solo para entretenerse (a diferencia de un lector de novelas o relatos), sino para aprender algo nuevo o ver un tema de actualidad desde otra perspectiva.
 
-**A quién va dirigido tu artículo. **Tienes que tener claro qué tipo de lectores tienes y tu artículo tiene que ser atractivo para ellos. No es igual escribir para expertos en el tema que para simples aficionados; ni es lo mismo escribir para lectores cultos que para iniciados; ni dirigirse a unos adolescentes que a unos jubilados, por ejemplo.
+** A quién va dirigido tu artículo. **Tienes que tener claro qué tipo de lectores tienes y tu artículo tiene que ser atractivo para ellos. No es igual escribir para expertos en el tema que para simples aficionados; ni es lo mismo escribir para lectores cultos que para iniciados; ni dirigirse a unos adolescentes que a unos jubilados, por ejemplo.
 
 ¿Cuál es la estructura de un artículo de opinión? No te compliques. Lo mejor es seguir la estructura básica de cualquier texto, es decir:
 
