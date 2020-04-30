@@ -4,7 +4,7 @@ Elige y define bien el tema del que vas a hablar. Necesitas estar bien informado
 
 **Cuál es el fin de tu artículo.** ¿qué quieres conseguir con tu artículo? Un artículo de opinión puede tener diferentes objetivos: opinar sobre algo, animar a lector a que actúe, mostrar un nuevo punto de vista, aportar una teoría nueva… Generalmente, el lector de artículos de opinión no lee solo para entretenerse (a diferencia de un lector de novelas o relatos), sino para aprender algo nuevo o ver un tema de actualidad desde otra perspectiva.
 
-**A quién va dirigido tu artículo.**Tienes que tener claro qué tipo de lectores tienes y tu artículo tiene que ser atractivo para ellos. No es igual escribir para expertos en el tema que para simples aficionados; ni es lo mismo escribir para lectores cultos que para iniciados; ni dirigirse a unos adolescentes que a unos jubilados, por ejemplo.
+**A quién va dirigido tu artículo.** Tienes que tener claro qué tipo de lectores tienes y tu artículo tiene que ser atractivo para ellos. No es igual escribir para expertos en el tema que para simples aficionados; ni es lo mismo escribir para lectores cultos que para iniciados; ni dirigirse a unos adolescentes que a unos jubilados, por ejemplo.
 
 ¿Cuál es la estructura de un artículo de opinión? No te compliques. Lo mejor es seguir la estructura básica de cualquier texto, es decir:
 
@@ -18,7 +18,7 @@ Expón el tema detalladamente. Lo que sabes o lo que has averiguado; añade argu
 
 **Características de un artículo de opinión:** concisión, claridad, precisión y belleza formal. Ten en cuenta que un artículo de opinión pertenece al grupo de textos periodísticos; no estás en el mundo literario (si bien en las columnas se produce una mezcla muy interesante entre periodismo y literatura, como hemos dicho antes, ya que muchos de los columnistas son escritores afamados). Por lo tanto, el artículo de opinión tiene unas características que se derivan de su fin y de su forma.
 
-Debe expresar una opinión particular de forma clara.
+**Debe expresar una opinión particular de forma clara.**
 Debe ser conciso y preciso, ya que no tiene mucho espacio (recuerda que es un texto breve).
 Debe hacer todo eso de forma correcta y bella (no hay que descuidar nunca la estética).
 
@@ -27,8 +27,8 @@ Usa frases cortas Esto tiene dos ventajas; por una parte es bueno para el lector
 
 Ordena la frase correctamente. Es decir: sujeto, verbo y complementos.
 
-No abuses de las preguntas retóricas
--
+**No abuses de las preguntas retóricas**
+
 Cuida la puntuación y la ortografía Aunque parezca algo obvio, un error común en los escritores que empiezan es puntuar incorrectamente los textos. Recuerda que existe el punto y coma, por ejemplo. Revisa bien el texto; no puedes permitirte ninguna falta de ortografía.
 
 Evita los sinónimos innecesarios Y las metáforas incomprensibles, los adjetivos equívocos… busca sobre todo la claridad.
