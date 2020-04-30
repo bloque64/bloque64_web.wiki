@@ -2,21 +2,21 @@ Guía del autor de artículos de opinión.
 
 Elige y define bien el tema del que vas a hablar. Necesitas estar bien informado sobre ese tema. Si ya lo conoces, perfecto; si no, busca información y organízala. Para que el artículo resulte interesante tienes que aportar alguna novedad; generalmente, el artículo trata de un tema actual por lo que el lector ya tiene una información previa; ofrécele algo nuevo que lo atraiga.
 
-Cuál es el fin de tu artículo.  ¿qué quieres conseguir con tu artículo? Un artículo de opinión puede tener diferentes objetivos: opinar sobre algo, animar a lector a que actúe, mostrar un nuevo punto de vista, aportar una teoría nueva… Generalmente, el lector de artículos de opinión no lee solo para entretenerse (a diferencia de un lector de novelas o relatos), sino para aprender algo nuevo o ver un tema de actualidad desde otra perspectiva.
--
-A quién va dirigido tu artículo. Tienes que tener claro qué tipo de lectores tienes y tu artículo tiene que ser atractivo para ellos. No es igual escribir para expertos en el tema que para simples aficionados; ni es lo mismo escribir para lectores cultos que para iniciados; ni dirigirse a unos adolescentes que a unos jubilados, por ejemplo.
+**Cuál es el fin de tu artículo. ** ¿qué quieres conseguir con tu artículo? Un artículo de opinión puede tener diferentes objetivos: opinar sobre algo, animar a lector a que actúe, mostrar un nuevo punto de vista, aportar una teoría nueva… Generalmente, el lector de artículos de opinión no lee solo para entretenerse (a diferencia de un lector de novelas o relatos), sino para aprender algo nuevo o ver un tema de actualidad desde otra perspectiva.
+
+**A quién va dirigido tu artículo. **Tienes que tener claro qué tipo de lectores tienes y tu artículo tiene que ser atractivo para ellos. No es igual escribir para expertos en el tema que para simples aficionados; ni es lo mismo escribir para lectores cultos que para iniciados; ni dirigirse a unos adolescentes que a unos jubilados, por ejemplo.
 
 ¿Cuál es la estructura de un artículo de opinión? No te compliques. Lo mejor es seguir la estructura básica de cualquier texto, es decir:
 
-  - Una introducción. Delimita el tema y cuál es tu objetivo al escribir el artículo.
-  - Un desarrollo en tres pasos: (1) Exposición, (2) Argumentación y (3) reflexión
-  - Referencias externas
--
+*   Una introducción. Delimita el tema y cuál es tu objetivo al escribir el artículo.
+*   Un desarrollo en tres pasos: (1) Exposición, (2) Argumentación y (3) reflexión
+*   Referencias externas
+
 Expón el tema detalladamente. Lo que sabes o lo que has averiguado; añade argumentos y alguna reflexión y acaba con opiniones o referencias externas; todo ello debe servir para apoyar tu opinión final, que aparecerá al final del artículo. ¡Cuidado! Un error común es tratar de convencer al lector, porque este puede sentirse manipulado y, por ello, reaccionar negativamente. Tu labor es exponer poco a poco los datos que te han llevado a la conclusión final. El lector debe conocer cada uno de tus argumentos y, después, decidirá libremente si está de acuerdo contigo… o no.
 
-Una conclusión. Ahora es el momento de expresar tu opinión sobre el tema. Ya has mostrado los argumentos que te han ayudado a formar tu opinión; tus lectores esperan tu conclusión final.
--
-Características de un artículo de opinión: concisión, claridad, precisión y belleza formal. Ten en cuenta que un artículo de opinión pertenece al grupo de textos periodísticos; no estás en el mundo literario (si bien en las columnas se produce una mezcla muy interesante entre periodismo y literatura, como hemos dicho antes, ya que muchos de los columnistas son escritores afamados). Por lo tanto, el artículo de opinión tiene unas características que se derivan de su fin y de su forma.
+**Una conclusión**. Ahora es el momento de expresar tu opinión sobre el tema. Ya has mostrado los argumentos que te han ayudado a formar tu opinión; tus lectores esperan tu conclusión final.
+
+**Características de un artículo de opinión:** concisión, claridad, precisión y belleza formal. Ten en cuenta que un artículo de opinión pertenece al grupo de textos periodísticos; no estás en el mundo literario (si bien en las columnas se produce una mezcla muy interesante entre periodismo y literatura, como hemos dicho antes, ya que muchos de los columnistas son escritores afamados). Por lo tanto, el artículo de opinión tiene unas características que se derivan de su fin y de su forma.
 
 Debe expresar una opinión particular de forma clara.
 Debe ser conciso y preciso, ya que no tiene mucho espacio (recuerda que es un texto breve).
